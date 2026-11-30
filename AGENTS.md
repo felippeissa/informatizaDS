@@ -1,13 +1,36 @@
 # Informatiza Design System — guia para agentes de IA
 
 Este repositório contém **duas versões independentes** do Informatiza Design System,
-usado em sistemas do Governo de Goiás. Antes de gerar qualquer interface, escolha a
-versão certa para a stack do projeto e siga **somente** o guia dela.
+usado em sistemas do Governo de Goiás.
+
+## Primeiro passo obrigatório: duas perguntas
+Sempre que o usuário for usar o Design System, antes de gerar qualquer interface, **pergunte**:
+
+1. > Qual é o **nome do projeto**?
+2. > Qual versão do Informatiza DS você quer usar: **3.0 (Angular)** ou **3.1 (HTML/CSS/JS)**?
+
+### Pastas do projeto (padrão obrigatório)
+Com o nome em mãos, crie (ou reaproveite, se já existirem) as três pastas, uma dentro da outra, na pasta de trabalho atual:
+
+```
+GESIS/
+└── Informatiza/
+    └── <Nome do projeto>/   ← todo o código e o repositório git do projeto ficam aqui
+```
+
+- Use o nome do projeto exatamente como o usuário informou.
+- Crie os arquivos, faça o `git init` ou o `git clone` **dentro de `GESIS/Informatiza/<Nome do projeto>/`**. Nada do projeto fica fora dessa pasta.
+
+### Versão
+
+- Resposta **3.0** → crie em **Angular 21 + PrimeNG 21**, seguindo só [`ds-3.0/AGENTS.md`](ds-3.0/AGENTS.md). Ícones: PrimeIcons (`pi pi-*`).
+- Resposta **3.1** → crie em **HTML + CSS + JS puro** com o tema **Inspinia** (Bootstrap 5), seguindo só [`ds-3.1/AGENTS.md`](ds-3.1/AGENTS.md). Ícones: Tabler Icons (`ti ti-*`).
+- Só pule uma pergunta se o usuário já tiver respondido no pedido. Não deduza a versão pela pasta ou pela stack do projeto.
 
 | Versão | Stack | Quando usar | Guia completo | Tokens |
 |---|---|---|---|---|
 | **DS 3.0** | Angular 21 + PrimeNG 21 (preset Aura, primária emerald) | Projeto Angular / SPA | [`ds-3.0/AGENTS.md`](ds-3.0/AGENTS.md) | [`ds-3.0/tokens.json`](ds-3.0/tokens.json) |
-| **DS 3.1** | HTML + CSS estático, Bootstrap 5 (base Inspinia) | Página HTML sem framework, protótipo estático | [`ds-3.1/AGENTS.md`](ds-3.1/AGENTS.md) | [`ds-3.1/tokens.json`](ds-3.1/tokens.json) |
+| **DS 3.1** | HTML + CSS + JS, Bootstrap 5 (base Inspinia) | Página HTML sem framework, protótipo estático | [`ds-3.1/AGENTS.md`](ds-3.1/AGENTS.md) | [`ds-3.1/tokens.json`](ds-3.1/tokens.json) |
 
 Nunca misture as duas: não use classes Bootstrap/Inspinia no 3.0, nem componentes PrimeNG no 3.1.
 

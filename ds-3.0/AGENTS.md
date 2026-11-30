@@ -5,7 +5,7 @@ Vitrine ao vivo: https://felippeissa.github.io/informatizaDS/3.0/ds · Tokens: [
 
 ## Stack
 - **Angular 21**, standalone components, signals, lazy loading, zoneless.
-- **PrimeNG 21** com preset **Aura** (`@primeuix/themes/aura`), cor primária **emerald**, superfície **slate** (claro) / **zinc** (escuro).
+- **PrimeNG 21** com preset **Aura** (`@primeuix/themes/aura`), cor primária **emerald** (verde — decisão mantida em 30/11/2026; não trocar), superfície **slate** (claro) / **zinc** (escuro).
 - Ícones: **somente PrimeIcons** (`pi pi-*`). Não use outras bibliotecas de ícones.
 - Fonte: **Inter** (`https://rsms.me/inter/inter.css`).
 - Modo escuro pela classe `.app-dark` no `<html>`.

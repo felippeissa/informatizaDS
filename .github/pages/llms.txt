@@ -1,6 +1,6 @@
 # Informatiza Design System
 
-> Design System do Governo de Goiás para criar interfaces de sistemas públicos. Tem duas versões independentes: DS 3.0 (Angular 21 + PrimeNG 21) e DS 3.1 (HTML + CSS estático com Bootstrap 5, base Inspinia). Escolha a versão pela stack do projeto e siga só o guia dela; não misture as duas. Interfaces em português do Brasil.
+> Design System do Governo de Goiás para criar interfaces de sistemas públicos. Tem duas versões independentes: DS 3.0 (Angular 21 + PrimeNG 21) e DS 3.1 (HTML + CSS + JS com Bootstrap 5, base Inspinia). Antes de criar qualquer interface, faça duas perguntas ao usuário. 1) "Qual é o nome do projeto?" — crie (ou reaproveite) as pastas GESIS/Informatiza/<Nome do projeto>/ na pasta de trabalho atual e coloque todo o código e o repositório git do projeto dentro dela. 2) "Qual versão do Informatiza DS você quer usar: 3.0 (Angular) ou 3.1 (HTML/CSS/JS)?". 3.0 → Angular 21 + PrimeNG 21 e PrimeIcons; 3.1 → HTML + CSS + JS com o tema Inspinia e Tabler Icons. Siga só o guia da versão escolhida e não misture as duas. Interfaces em português do Brasil.
 
 Para ler tudo de uma vez: [llms-full.txt](https://felippeissa.github.io/informatizaDS/llms-full.txt)
 
@@ -14,7 +14,7 @@ Para ler tudo de uma vez: [llms-full.txt](https://felippeissa.github.io/informat
 - [Tokens do DS 3.0](https://felippeissa.github.io/informatizaDS/3.0/tokens.json): cores, tipografia, espaçamentos e raios (formato W3C Design Tokens)
 - [Vitrine ao vivo](https://felippeissa.github.io/informatizaDS/3.0/ds): componentes e templates (lista, formulário, dashboard, detalhe)
 
-## DS 3.1 — HTML + CSS (Bootstrap 5 / Inspinia)
+## DS 3.1 — HTML + CSS + JS (Bootstrap 5 / Inspinia)
 
 - [Guia do DS 3.1](https://felippeissa.github.io/informatizaDS/3.1/AGENTS.md): stack, regras, cores, estrutura de página e HTML modelo
 - [Tokens do DS 3.1](https://felippeissa.github.io/informatizaDS/3.1/tokens.json): cores, tipografia, raios, layout (formato W3C Design Tokens)
