@@ -1,6 +1,6 @@
 # informatizaDS — Guia do projeto
 
-Projeto Angular (pasta `ds-3.0/` do repo; o DS 3.1 em HTML/CSS fica em `../ds-3.1/`) com a vitrine do
+Projeto Angular (pasta `ds-3.0/` do repo) com a vitrine do
 **Informatiza Design System 3.0**. Base: template **sakai-ng**.
 
 > Leia este arquivo antes de explorar o código. Ele existe para você resolver
@@ -10,7 +10,7 @@ Projeto Angular (pasta `ds-3.0/` do repo; o DS 3.1 em HTML/CSS fica em `../ds-3.
 ## Stack
 - **Angular 21** + **PrimeNG 21** (decidido em 26/11/2026; o guia GESIS ainda cita Angular 19) — preset **Aura**, cor primária **emerald** (verde mantido como primário — decidido em 30/11/2026), standalone components, lazy loading, signals.
 - **Ícones: somente PrimeIcons** (`pi pi-*`) — decidido em 26/11/2026; não adotar outra biblioteca.
-- **DS 3.1 (`../ds-3.1`) não deve ser alterado** por enquanto.
+- **Foco só no DS 3.0.** O DS 3.1 foi removido do repositório (02/12/2026) e será um projeto novo depois. Não crie nada do 3.1 aqui.
 - **Breakpoints e espaçamentos seguem o guia GESIS**: 390 / 640 / 768 / 1024 / 1280 / 1920; 16px entre botões, campos, colunas e blocos.
 - Fonte **Inter var** (carregada de `rsms.me` no `src/index.html`).
 - Tudo é **mockado** — sem backend, banco de dados ou IA reais.
@@ -28,7 +28,7 @@ Projeto Angular (pasta `ds-3.0/` do repo; o DS 3.1 em HTML/CSS fica em `../ds-3.
 
 Rotas raiz em `src/app.routes.ts` (`/ds` embrulhada por `AppLayout`; `/auth` e `/notfound` sem layout). Os sistemas GO.DEV, Manual Inteligente, Drácon, ASSINAGO e PROTEGE foram removidos.
 
-Guia para outras IAs: [`AGENTS.md`](AGENTS.md) + [`tokens.json`](tokens.json) — mantenha em sincronia com este arquivo. Estilos `.ds-*` ficam em `src/assets/ds/_ds.scss`. Padrões de UX da GESIS em `src/app/ds/padroes/` (rota `/ds/padroes`, estilos `.ux-*` em `src/assets/ds/_padroes.scss`). Foundations (cores, tipografia, espaçamento, bordas, ícones, grid) em `src/app/ds/foundations/` (rota `/ds/foundations`), estilos `.fnd-*` em `src/assets/ds/_foundations.scss`. A raiz é 14px (1rem = 14px).
+Guia para outras IAs: [`AGENTS.md`](AGENTS.md) é só o **índice**; o conteúdo fica em camadas em [`references/`](references/) (foundations, espacamento, qualidade, marca, composicao, implementacao) + [`tokens.json`](tokens.json). Ao mudar uma regra, atualize a camada certa — mantenha em sincronia com este arquivo. Estilos `.ds-*` ficam em `src/assets/ds/_ds.scss`. Padrões de UX da GESIS em `src/app/ds/padroes/` (rota `/ds/padroes`, estilos `.ux-*` em `src/assets/ds/_padroes.scss`). Foundations (cores, tipografia, espaçamento, bordas, ícones, grid) em `src/app/ds/foundations/` (rota `/ds/foundations`), estilos `.fnd-*` em `src/assets/ds/_foundations.scss`. A raiz é 14px (1rem = 14px).
 
 ## Regras de design (OBRIGATÓRIAS)
 1. **Nunca `padding: 0` / `0px`.** Todo elemento tem respiro.

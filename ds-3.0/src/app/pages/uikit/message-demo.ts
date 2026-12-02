@@ -62,7 +62,7 @@ import { DEMO_STYLES } from './demo-shared.styles';
                             <p-message severity="info" styleClass="w-full">
                                 <ng-template #content>
                                     <div style="display:flex;align-items:center;justify-content:space-between;width:100%">
-                                        <span>Nova versão disponível: <strong>v3.1.0</strong></span>
+                                        <span>Nova versão disponível: <strong>v2.4.0</strong></span>
                                         <p-button label="Atualizar" size="small" severity="info" text />
                                     </div>
                                 </ng-template>
